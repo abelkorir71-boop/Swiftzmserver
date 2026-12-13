@@ -5,7 +5,7 @@ import { v4 as uuidv4 } from "uuid";
 
 const app = express();
 
-const LIPILA_API_KEY = "lsk_01a25b63-67a9-76da-ab8e-a734c49dab67";
+const LIPILA_API_KEY = "lsk_01a26b7e-f495-7155-87c4-c8d3c328996b";
 const LIPILA_BASE_URL = "https://blz.lipila.io/api/v1";
 
 app.use(cors());
